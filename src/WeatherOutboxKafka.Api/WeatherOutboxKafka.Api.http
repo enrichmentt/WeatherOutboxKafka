@@ -1,0 +1,6 @@
+@WeatherOutboxKafka.Api_HostAddress = http://localhost:5108
+
+GET {{WeatherOutboxKafka.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
