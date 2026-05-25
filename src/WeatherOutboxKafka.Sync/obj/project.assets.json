@@ -1,11 +1,48 @@
 {
   "version": 3,
   "targets": {
-    "net10.0": {}
+    "net10.0": {
+      "WeatherOutboxKafka.Common/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/WeatherOutboxKafka.Common.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/WeatherOutboxKafka.Common.dll": {}
+        }
+      },
+      "WeatherOutboxKafka.Infrastucture/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "WeatherOutboxKafka.Common": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/WeatherOutboxKafka.Infrastucture.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/WeatherOutboxKafka.Infrastucture.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "WeatherOutboxKafka.Common/1.0.0": {
+      "type": "project",
+      "path": "../WeatherOutboxKafka.Common/WeatherOutboxKafka.Common.csproj",
+      "msbuildProject": "../WeatherOutboxKafka.Common/WeatherOutboxKafka.Common.csproj"
+    },
+    "WeatherOutboxKafka.Infrastucture/1.0.0": {
+      "type": "project",
+      "path": "../WeatherOutboxKafka.Infrastucture/WeatherOutboxKafka.Infrastucture.csproj",
+      "msbuildProject": "../WeatherOutboxKafka.Infrastucture/WeatherOutboxKafka.Infrastucture.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0": []
+    "net10.0": [
+      "WeatherOutboxKafka.Infrastucture >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "/Users/vpekshev/.nuget/packages/": {}
@@ -31,7 +68,11 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "/Users/vpekshev/git/github.com/enrichmentt/WeatherOutboxKafka/src/WeatherOutboxKafka.Infrastucture/WeatherOutboxKafka.Infrastucture.csproj": {
+              "projectPath": "/Users/vpekshev/git/github.com/enrichmentt/WeatherOutboxKafka/src/WeatherOutboxKafka.Infrastucture/WeatherOutboxKafka.Infrastucture.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

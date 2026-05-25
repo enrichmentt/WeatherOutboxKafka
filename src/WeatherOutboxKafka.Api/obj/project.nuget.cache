@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "v7VX2Ptdjx0=",
+  "dgSpecHash": "k005sN8sxhU=",
   "success": true,
   "projectFilePath": "/Users/vpekshev/git/github.com/enrichmentt/WeatherOutboxKafka/src/WeatherOutboxKafka.Api/WeatherOutboxKafka.Api.csproj",
   "expectedPackageFiles": [

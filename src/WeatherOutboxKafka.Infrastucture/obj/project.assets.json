@@ -1,11 +1,30 @@
 {
   "version": 3,
   "targets": {
-    "net10.0": {}
+    "net10.0": {
+      "WeatherOutboxKafka.Common/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/WeatherOutboxKafka.Common.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/WeatherOutboxKafka.Common.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "WeatherOutboxKafka.Common/1.0.0": {
+      "type": "project",
+      "path": "../WeatherOutboxKafka.Common/WeatherOutboxKafka.Common.csproj",
+      "msbuildProject": "../WeatherOutboxKafka.Common/WeatherOutboxKafka.Common.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0": []
+    "net10.0": [
+      "WeatherOutboxKafka.Common >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "/Users/vpekshev/.nuget/packages/": {}
@@ -31,7 +50,11 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "/Users/vpekshev/git/github.com/enrichmentt/WeatherOutboxKafka/src/WeatherOutboxKafka.Common/WeatherOutboxKafka.Common.csproj": {
+              "projectPath": "/Users/vpekshev/git/github.com/enrichmentt/WeatherOutboxKafka/src/WeatherOutboxKafka.Common/WeatherOutboxKafka.Common.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

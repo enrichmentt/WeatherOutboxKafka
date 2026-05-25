@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\WeatherOutboxKafka.Common\WeatherOutboxKafka.Common.csproj" />
+  </ItemGroup>
+
 </Project>
